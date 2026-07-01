@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6q0107/v1
+canonical_location: https://kanripo.org/bkk/KR6q0107/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 大乘開心顯性頓悟真宗論
+  identifiers:
+    alt_id:
+    - T85n2835
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2835.xml
+    old_id: T85n2835
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0107_000.yaml, hash: 'sha256:5e87cbade653794bfdb01275475d5882421daa759b152948a53f61117f30a6a1'}
+  - {seq: 1, filename: KR6q0107_001.yaml, hash: 'sha256:42c82b40939b40d12a7991a26a3ebb0b134bdd95b2657c60b608226f95190e8f'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6q0107_001.markers.yaml, hash: 'sha256:89d0ce517bacfe08e17c7a50c80c423c04c89b7e190d963fe0ca2001e6dc8531'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0107_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 5065
+  label: 大乘開心顯性頓悟真宗論
+  type: juan
+  level: 1
+hash: sha256:b11a6f0ebf44d4c4808eaa1eed7caf64bdb583000a11525be2c63796798e023d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

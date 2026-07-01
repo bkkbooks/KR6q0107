@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0107/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大乘開心顯性頓悟真宗論
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2835.xml
+    old_id: T85n2835
+hash: sha256:5e87cbade653794bfdb01275475d5882421daa759b152948a53f61117f30a6a1
