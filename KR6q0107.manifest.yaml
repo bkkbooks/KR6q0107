@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0107_000.yaml, hash: 'sha256:5e87cbade653794bfdb01275475d5882421daa759b152948a53f61117f30a6a1'}
-  - {seq: 1, filename: KR6q0107_001.yaml, hash: 'sha256:42c82b40939b40d12a7991a26a3ebb0b134bdd95b2657c60b608226f95190e8f'}
+  - {seq: 1, filename: KR6q0107_001.yaml, hash: 'sha256:0c1384675577e3a1290bd749bfca297971864186f375cf18ec49d638974eff41'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6q0107_001.markers.yaml, hash: 'sha256:89d0ce517bacfe08e17c7a50c80c423c04c89b7e190d963fe0ca2001e6dc8531'}
+  - {seq: 0, role: markers, filename: assets/KR6q0107_000.markers.yaml, hash: 'sha256:ab5c131e5fc17821547ea96cfaa78aebd4354825fbd8b4fb814a6743044e758e'}
+  - {seq: 1, role: markers, filename: assets/KR6q0107_001.markers.yaml, hash: 'sha256:e23689709367152aaea78646af3bac76bc490a79e630b72053d299ed1586a56e'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 大乘開心顯性頓悟真宗論
   type: juan
   level: 1
-hash: sha256:b11a6f0ebf44d4c4808eaa1eed7caf64bdb583000a11525be2c63796798e023d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:4231e593103c4fbdc1eb4ba3bb32bde0f70effacc9d0a6860c88c7a06428f0cf
