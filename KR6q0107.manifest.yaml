@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0107/v1
 canonical_location: https://kanripo.org/bkk/KR6q0107/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 大乘開心顯性頓悟真宗論
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0107_000.yaml, hash: 'sha256:5e87cbade653794bfdb01275475d5882421daa759b152948a53f61117f30a6a1'}
-  - {seq: 1, filename: KR6q0107_001.yaml, hash: 'sha256:0c1384675577e3a1290bd749bfca297971864186f375cf18ec49d638974eff41'}
+  - {seq: 1, filename: KR6q0107_001.yaml, hash: 'sha256:ac1d2713f181276e2d1fe7afb5a6ba55b0ad688f1ae7e0d110c55247e200d636'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6q0107_000.markers.yaml, hash: 'sha256:ab5c131e5fc17821547ea96cfaa78aebd4354825fbd8b4fb814a6743044e758e'}
-  - {seq: 1, role: markers, filename: assets/KR6q0107_001.markers.yaml, hash: 'sha256:e23689709367152aaea78646af3bac76bc490a79e630b72053d299ed1586a56e'}
+  - {seq: 1, role: markers, filename: assets/KR6q0107_001.markers.yaml, hash: 'sha256:f5a1397a19b691b89d66c1ce4aaae5baf3f4e69658ceace0493d89255041e39b'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 大乘開心顯性頓悟真宗論
   type: juan
   level: 1
-hash: sha256:4231e593103c4fbdc1eb4ba3bb32bde0f70effacc9d0a6860c88c7a06428f0cf
+hash: sha256:d33b7102b0cba3b63e92dfeb4cb227464696ab49657bd33cf0b4d71e00ac4155
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
